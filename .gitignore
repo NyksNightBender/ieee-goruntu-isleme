@@ -1,0 +1,8 @@
+# Sanal ortamlar: herkes kendi bilgisayarında requirements.txt ile kurar
+.venv/
+
+# Python'un kendi ürettiği önbellek dosyaları
+__pycache__/
+
+# macOS'un klasörlere bıraktığı gizli dosya
+.DS_Store
