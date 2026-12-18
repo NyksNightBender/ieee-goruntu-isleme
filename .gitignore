@@ -6,3 +6,6 @@ __pycache__/
 
 # macOS'un klasörlere bıraktığı gizli dosya
 .DS_Store
+
+# MediaPipe model dosyası: README'deki komutla indirilir
+*.task
